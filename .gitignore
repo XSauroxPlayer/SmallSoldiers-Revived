@@ -1,0 +1,17 @@
+# The game, the CD image and everything taken from them: never commit them.
+# The playable game is published as a release asset instead.
+*.iso
+*.mdf
+*.mds
+*THEiSOZONE*/
+Small Soldiers/
+game/
+decomp/
+ghidra_project/
+
+# build output and test runs
+wrapper/build/
+dist/
+logs/
+*.zip
+__pycache__/
