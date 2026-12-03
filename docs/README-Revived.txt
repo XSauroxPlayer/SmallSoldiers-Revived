@@ -22,7 +22,7 @@ Settings: smallsoldiers.ini (open it with Notepad)
   [keys]               change or turn off the key remapping
 If something goes wrong, ddraw_log.txt in this folder says what happened.
 
-Small Soldiers and its data belong to their rights holders; they are published here with permission.
+Small Soldiers and its data belong to their rights holders.
 
 ----------------------------------------------------------------------------------------------------
 
@@ -47,4 +47,4 @@ Impostazioni: smallsoldiers.ini (si apre con Blocco note)
   [keys]               cambia o disattiva i tasti rimappati
 Se qualcosa non va, ddraw_log.txt in questa cartella dice cosa e' successo.
 
-Small Soldiers e i suoi dati appartengono ai rispettivi titolari dei diritti; sono pubblicati qui con permesso.
+Small Soldiers e i suoi dati appartengono ai rispettivi titolari dei diritti.

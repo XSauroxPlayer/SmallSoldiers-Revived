@@ -81,5 +81,4 @@ powershell -ExecutionPolicy Bypass -File tools\make_dist.ps1 -Iso percorso\di\GL
 | `tools/` | `make_dist.ps1` zip della release, `run_test.ps1` prove, script di esportazione per Ghidra, utilità in Python |
 | `NOTES.md` | come il gioco usa Windows, cosa è stato scoperto e come la correzione vi corrisponde |
 
-La DLL è sotto licenza MIT. Small Soldiers e i suoi dati appartengono ai rispettivi titolari dei diritti; sono
-pubblicati qui con permesso.
+La DLL è sotto licenza MIT. Small Soldiers e i suoi dati appartengono ai rispettivi titolari dei diritti.
