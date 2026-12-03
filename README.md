@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![A battle at 1280x960](docs/screenshot.png)
 
 **Small Soldiers: Globotech Design Lab** (Hasbro Interactive, 1998) running on Windows 10 and 11. The game no
@@ -81,3 +83,7 @@ powershell -ExecutionPolicy Bypass -File tools\make_dist.ps1 -Iso path\to\GLOBOT
 | `NOTES.md` | how the game uses Windows, what was found and how the fix maps to it |
 
 The DLL is under the MIT license. Small Soldiers and its data belong to their rights holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).

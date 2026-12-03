@@ -1,5 +1,6 @@
 SMALL SOLDIERS: GLOBOTECH DESIGN LAB - REVIVED
 https://github.com/XSauroxPlayer/SmallSoldiers-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 Small Soldiers: Globotech Design Lab (Hasbro Interactive, 1998) for Windows 10 and 11.
 No installation and no CD needed: run SmallSoldiers.exe.
